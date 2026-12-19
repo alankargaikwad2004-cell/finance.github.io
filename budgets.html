@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#4F46E5">
+  <title>Budgets &amp; Categories — SpendTrack</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="app.css" rel="stylesheet">
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased">
+  <div class="min-h-screen flex flex-col lg:flex-row">
+    <!-- Desktop Collapsible Sidebar -->
+    <aside id="app-sidebar" class="hidden lg:flex flex-col justify-between w-60 min-h-screen shrink-0 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-r border-light-outline-variant dark:border-dark-outline-variant transition-colors duration-state-change">
+      <div class="p-gutter-md flex flex-col gap-gutter-lg">
+        <div class="flex items-center justify-between px-gutter-sm py-gutter-xs">
+          <a href="dashboard.html" class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+            </span>
+            <span class="sidebar-label font-headline text-title-md text-light-on-surface dark:text-dark-on-surface">SpendTrack</span>
+          </a>
+          <button id="sidebar-collapse-btn" type="button" aria-label="Collapse sidebar" class="inline-flex items-center justify-center w-7 h-7 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dock_to_left</span>
+          </button>
+        </div>
+
+        <nav aria-label="Primary" class="flex flex-col gap-gutter-xs">
+          <a href="dashboard.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+            <span class="sidebar-label font-label text-label-lg">Dashboard</span>
+          </a>
+          <a href="expenses.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+            <span class="sidebar-label font-label text-label-lg">Expenses</span>
+          </a>
+          <a href="subscriptions.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">autorenew</span>
+            <span class="sidebar-label font-label text-label-lg">Recurring Bills</span>
+          </a>
+          <a href="budgets.html" aria-current="page" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">pie_chart</span>
+            <span class="sidebar-label font-label text-label-lg">Budgets &amp; Goals</span>
+          </a>
+          <a href="reports.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+            <span class="sidebar-label font-label text-label-lg">Reports &amp; Analytics</span>
+          </a>
+          <a href="settings.html" class="flex items-center gap-gutter-sm px-gutter-sm py-gutter-sm rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-surface-container-low dark:hover:bg-dark-surface-container">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+            <span class="sidebar-label font-label text-label-lg">Settings</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="p-gutter-md border-t border-light-outline-variant dark:border-dark-outline-variant flex items-center justify-between gap-gutter-xs">
+        <div class="flex items-center gap-gutter-sm px-gutter-xs min-w-0">
+          <div id="sidebar-user-initials" class="w-8 h-8 rounded-full bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container flex items-center justify-center font-label text-label-sm shrink-0">--</div>
+          <div class="sidebar-label min-w-0">
+            <p id="sidebar-user-name" class="font-label text-label-sm text-light-on-surface dark:text-dark-on-surface truncate">Loading...</p>
+            <p id="sidebar-user-plan" class="font-body text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant truncate">Personal Plan</p>
+          </div>
+        </div>
+        <button type="button" data-logout-btn aria-label="Sign out" title="Sign out" class="sidebar-label inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant hover:bg-light-error-container dark:hover:bg-dark-error-container hover:text-light-error dark:hover:text-dark-error shrink-0">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+        </button>
+      </div>
+    </aside>
+
+    <div class="flex-1 flex flex-col min-w-0 pb-20 lg:pb-0">
+      <header class="sticky top-0 z-30 min-h-16 py-gutter-sm px-gutter-sm sm:px-gutter-md lg:px-gutter-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-b border-light-outline-variant dark:border-dark-outline-variant flex flex-wrap items-center justify-between gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm min-w-0 flex-wrap">
+          <h1 class="font-headline text-title-md sm:text-headline-md text-light-on-surface dark:text-dark-on-surface">Budgets &amp; Goals</h1>
+          <select id="month-select" aria-label="Select month" class="rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface text-light-on-surface dark:text-dark-on-surface font-label text-label-sm px-gutter-sm py-gutter-xs max-w-[155px] sm:max-w-none"></select>
+        </div>
+
+        <div class="flex items-center gap-gutter-xs sm:gap-gutter-sm shrink-0">
+          <button id="theme-toggle-btn" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant">
+            <span id="theme-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">dark_mode</span>
+          </button>
+          <button type="button" data-logout-btn aria-label="Sign out" title="Sign out" class="lg:hidden inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant hover:text-light-error dark:hover:text-dark-error">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">logout</span>
+          </button>
+          <button id="open-cat-modal-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm sm:px-gutter-md py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary hover:opacity-90">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            <span class="font-label text-label-sm"><span class="hidden sm:inline">Create </span>Category</span>
+          </button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-gutter-sm sm:p-gutter-md pb-24 lg:p-gutter-lg max-w-7xl w-full mx-auto flex flex-col gap-gutter-md sm:gap-gutter-lg">
+        <!-- Global Monthly Budget Card -->
+        <section class="p-gutter-md sm:p-gutter-lg rounded-md bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col md:flex-row md:items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs min-w-0">
+            <p class="font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Global Monthly Budget</p>
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <p id="global-budget-display" class="font-headline text-display-lg-mobile lg:text-display-lg text-light-on-surface dark:text-dark-on-surface tabular-nums">₹60,000</p>
+              <button id="edit-global-btn" type="button" class="px-gutter-sm py-gutter-xs rounded border border-light-outline-variant dark:border-dark-outline-variant font-label text-label-sm text-light-primary dark:text-dark-primary">Edit limit</button>
+            </div>
+            <p id="global-budget-summary" class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant tabular-nums">Loading...</p>
+          </div>
+
+          <form id="global-edit-form" hidden class="flex flex-col sm:flex-row items-stretch sm:items-center gap-gutter-sm w-full md:w-auto">
+            <label for="global-input" class="sr-only">Monthly budget amount</label>
+            <input id="global-input" type="number" step="0.01" min="100" value="60000" required class="w-full sm:w-36 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-sm tabular-nums">
+            <button type="submit" class="px-gutter-md py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg">Save</button>
+          </form>
+        </section>
+
+        <section id="categories-grid" aria-label="Category Budgets" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-gutter-md items-stretch"></section>
+      </main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav aria-label="Mobile Navigation" class="mobile-bottom-nav lg:hidden fixed bottom-0 inset-x-0 z-40 bg-light-surface-container-lowest dark:bg-dark-surface-container-low border-t border-light-outline-variant dark:border-dark-outline-variant grid grid-cols-6 items-center">
+      <a href="dashboard.html" class="flex flex-col items-center justify-center gap-gutter-xs px-0.5 min-w-0 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">dashboard</span>
+        <span class="font-label text-[11px] leading-tight truncate max-w-full">Home</span>
+      </a>
+      <a href="expenses.html" class="flex flex-col items-center justify-center gap-gutter-xs px-0.5 min-w-0 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">receipt_long</span>
+        <span class="font-label text-[11px] leading-tight truncate max-w-full">Ledger</span>
+      </a>
+      <a href="subscriptions.html" class="flex flex-col items-center justify-center gap-gutter-xs px-0.5 min-w-0 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">autorenew</span>
+        <span class="font-label text-[11px] leading-tight truncate max-w-full">Bills</span>
+      </a>
+      <a href="budgets.html" aria-current="page" class="flex flex-col items-center justify-center gap-gutter-xs px-0.5 min-w-0 text-light-primary dark:text-dark-primary">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">pie_chart</span>
+        <span class="font-label text-[11px] leading-tight truncate max-w-full">Budgets</span>
+      </a>
+      <a href="reports.html" class="flex flex-col items-center justify-center gap-gutter-xs px-0.5 min-w-0 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">bar_chart</span>
+        <span class="font-label text-[11px] leading-tight truncate max-w-full">Reports</span>
+      </a>
+      <a href="settings.html" class="flex flex-col items-center justify-center gap-gutter-xs px-0.5 min-w-0 text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">settings</span>
+        <span class="font-label text-[11px] leading-tight truncate max-w-full">Settings</span>
+      </a>
+    </nav>
+  </div>
+
+  <!-- Create / Edit Category Modal -->
+  <dialog id="cat-modal" aria-labelledby="cat-modal-title" class="p-0 rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant text-light-on-surface dark:text-dark-on-surface w-[calc(100%-1.5rem)] max-w-md shadow-xl">
+    <form id="cat-form">
+      <header class="flex items-start justify-between p-gutter-lg border-b border-light-outline-variant dark:border-dark-outline-variant">
+        <div>
+          <h2 id="cat-modal-title" class="font-title text-title-md">Create Category</h2>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Set a monthly spending limit and type.</p>
+        </div>
+        <button type="button" id="close-cat-modal" aria-label="Close dialog" class="inline-flex items-center justify-center w-8 h-8 rounded text-light-on-surface-variant dark:text-dark-on-surface-variant">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+        </button>
+      </header>
+      <div class="p-gutter-lg flex flex-col gap-gutter-md">
+        <input id="c-id" type="hidden" value="">
+        <div>
+          <label for="c-name" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-xs">Category Name</label>
+          <input id="c-name" type="text" maxlength="80" required placeholder="e.g., Books &amp; Courses" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-sm">
+        </div>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-gutter-sm">
+          <div>
+            <label for="c-type" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-xs">Budget Type</label>
+            <select id="c-type" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-sm">
+              <option value="Variable">Variable</option>
+              <option value="Fixed">Fixed</option>
+            </select>
+          </div>
+          <div>
+            <label for="c-limit" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-xs">Monthly Limit</label>
+            <input id="c-limit" type="number" step="0.01" min="1" required placeholder="2500" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-sm tabular-nums">
+          </div>
+        </div>
+      </div>
+      <footer class="flex items-center justify-end gap-gutter-sm px-gutter-lg py-gutter-md bg-light-surface-container-low dark:bg-dark-surface-container border-t border-light-outline-variant dark:border-dark-outline-variant">
+        <button type="button" id="cancel-cat-modal" class="px-gutter-md py-gutter-sm rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low font-label text-label-lg">Cancel</button>
+        <button id="c-submit-btn" type="submit" class="px-gutter-md py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg">Create Category</button>
+      </footer>
+    </form>
+  </dialog>
+
+  <script src="store.js"></script>
+  <script src="common.js"></script>
+  <script src="budgets.js"></script>
+</body>
+</html>

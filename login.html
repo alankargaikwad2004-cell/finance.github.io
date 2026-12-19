@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#4F46E5">
+  <title>Sign In — SpendTrack</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script src="tailwind-config.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link href="app.css" rel="stylesheet">
+</head>
+<body class="bg-light-background dark:bg-dark-background text-light-on-background dark:text-dark-on-background font-body antialiased min-h-screen flex flex-col justify-center items-center p-gutter-md">
+  <div class="w-full max-w-md flex flex-col gap-gutter-lg">
+    <header class="flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">account_balance_wallet</span>
+        </span>
+        <div>
+          <h1 class="font-headline text-headline-md text-light-on-surface dark:text-dark-on-surface">SpendTrack</h1>
+          <p class="font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Secure Personal Finance Manager</p>
+        </div>
+      </div>
+
+      <button id="theme-toggle-btn" type="button" aria-label="Toggle dark mode" class="inline-flex items-center justify-center w-9 h-9 rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface-container-lowest dark:bg-dark-surface-container-low text-light-on-surface-variant dark:text-dark-on-surface-variant">
+        <span id="theme-icon" class="material-symbols-outlined text-title-md" aria-hidden="true">dark_mode</span>
+      </button>
+    </header>
+
+    <main class="p-gutter-lg rounded-lg bg-light-surface-container-lowest dark:bg-dark-surface-container-low border border-light-outline-variant dark:border-dark-outline-variant flex flex-col gap-gutter-md">
+      <div class="flex gap-gutter-xs p-gutter-xs rounded bg-light-surface-container-low dark:bg-dark-surface-container">
+        <button id="tab-login" type="button" class="flex-1 py-gutter-sm rounded font-label text-label-lg bg-light-primary-container dark:bg-dark-primary-container text-light-on-primary-container dark:text-dark-on-primary-container">Sign In</button>
+        <button id="tab-register" type="button" class="flex-1 py-gutter-sm rounded font-label text-label-lg text-light-on-surface-variant dark:text-dark-on-surface-variant">Create Account</button>
+      </div>
+
+      <div id="auth-alert" hidden class="p-gutter-sm rounded bg-light-error-container dark:bg-dark-error-container text-light-on-error-container dark:text-dark-on-error-container font-label text-label-sm"></div>
+
+      <!-- Login Form -->
+      <form id="login-form" class="flex flex-col gap-gutter-md">
+        <div>
+          <label for="login-email" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-xs">Email Address</label>
+          <input id="login-email" type="email" required autocomplete="email" placeholder="you@example.com" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-sm">
+        </div>
+        <div>
+          <label for="login-password" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-xs">Password</label>
+          <input id="login-password" type="password" required autocomplete="current-password" placeholder="Enter your password" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-sm">
+        </div>
+        <button id="login-submit-btn" type="submit" class="w-full py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90">Sign In Securely</button>
+      </form>
+
+      <!-- Register Form -->
+      <form id="register-form" hidden class="flex flex-col gap-gutter-md">
+        <div>
+          <label for="reg-name" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-xs">Full Name</label>
+          <input id="reg-name" type="text" required minlength="2" maxlength="100" autocomplete="name" placeholder="Your full name" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-sm">
+        </div>
+        <div>
+          <label for="reg-email" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-xs">Email Address</label>
+          <input id="reg-email" type="email" required maxlength="190" autocomplete="email" placeholder="you@example.com" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-sm">
+        </div>
+        <div>
+          <label for="reg-password" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-xs">Password</label>
+          <input id="reg-password" type="password" required minlength="8" autocomplete="new-password" placeholder="Min 8 chars, upper, lower, number, symbol" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-sm">
+        </div>
+        <div>
+          <label for="reg-password-confirm" class="block font-label text-label-sm text-light-on-surface-variant dark:text-dark-on-surface-variant mb-gutter-xs">Confirm Password</label>
+          <input id="reg-password-confirm" type="password" required minlength="8" autocomplete="new-password" placeholder="Re-enter password" class="w-full rounded border border-light-outline-variant dark:border-dark-outline-variant bg-light-surface dark:bg-dark-surface px-gutter-sm py-gutter-sm">
+        </div>
+        <button id="register-submit-btn" type="submit" class="w-full py-gutter-sm rounded bg-light-primary dark:bg-dark-primary text-light-on-primary dark:text-dark-on-primary font-label text-label-lg hover:opacity-90">Create Secure Account</button>
+      </form>
+    </main>
+
+    <p class="text-center font-body text-body-sm text-light-on-surface-variant dark:text-dark-on-surface-variant">Protected with salted SHA-256 stretching, rate limiting, and XSS-safe rendering.</p>
+  </div>
+
+  <script src="store.js"></script>
+  <script src="common.js"></script>
+  <script src="login.js"></script>
+</body>
+</html>

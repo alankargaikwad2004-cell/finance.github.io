@@ -1,0 +1,198 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Bag — Linen &amp; Lace</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-ivory text-espresso font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 bg-espresso text-on-primary border-b border-espresso shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-4">
+      <a href="Home.html" class="flex items-center gap-2.5 shrink-0">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+          <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+          <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+        </svg>
+        <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6" aria-label="Primary Navigation">
+        <a href="Shop.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Continue Shopping</a>
+        <a href="StyleStudio.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Style Studio</a>
+        <a href="Drops.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Drops</a>
+        <a href="Wishlist.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Wishlist</a>
+      </nav>
+      <a href="Account.html" aria-label="Account" class="w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors"><span class="material-symbols-outlined text-title-md">person</span></a>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-10">
+    <h1 class="font-headline text-display-md-mobile lg:text-display-md text-espresso mb-8">Your Shopping Bag</h1>
+
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
+      <!-- Left: Cart Items -->
+      <section id="cart-items-list" class="lg:col-span-7 space-y-4">
+              <article class="bg-card border border-sand rounded-md p-4 flex gap-4">
+                <a href="ProductDetail.html?id=ll-01" class="shrink-0"><img src="images/image_5.png" alt="Ivory Pure Linen Shirt" class="w-24 h-32 object-cover rounded"></a>
+                <div class="flex-1 flex flex-col justify-between">
+                  <div class="flex items-start justify-between gap-2">
+                    <div>
+                      <span class="text-label-sm text-sage-deep">100% Pure Linen</span>
+                      <a href="ProductDetail.html?id=ll-01" class="font-title text-title-md text-espresso hover:text-terracotta-deep block">Ivory Pure Linen Shirt</a>
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-3 my-2">
+                    <select aria-label="Select size" class="rounded-full border border-sand bg-ivory px-3 py-1 text-label-sm">
+                      <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option>
+                    </select>
+                    <select aria-label="Select color" class="rounded-full border border-sand bg-ivory px-3 py-1 text-label-sm">
+                      <option selected>Ivory</option><option>Sand</option><option>Terracotta</option><option>Sage</option>
+                    </select>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="text-body-sm text-muted">Qty: 1</span>
+                    <span class="font-title text-title-md text-espresso tabular-nums">₹2,899</span>
+                  </div>
+                </div>
+              </article>
+              <article class="bg-card border border-sand rounded-md p-4 flex gap-4">
+                <a href="ProductDetail.html?id=ll-02" class="shrink-0"><img src="images/image_6.png" alt="Jaipur Lace Midi Dress" class="w-24 h-32 object-cover rounded"></a>
+                <div class="flex-1 flex flex-col justify-between">
+                  <div class="flex items-start justify-between gap-2">
+                    <div>
+                      <span class="text-label-sm text-sage-deep">Hand-Embroidered Lace</span>
+                      <a href="ProductDetail.html?id=ll-02" class="font-title text-title-md text-espresso hover:text-terracotta-deep block">Jaipur Lace Midi Dress</a>
+                    </div>
+                  </div>
+                  <div class="flex flex-wrap items-center gap-3 my-2">
+                    <select aria-label="Select size" class="rounded-full border border-sand bg-ivory px-3 py-1 text-label-sm">
+                      <option>XS</option><option>S</option><option selected>M</option><option>L</option><option>XL</option>
+                    </select>
+                    <select aria-label="Select color" class="rounded-full border border-sand bg-ivory px-3 py-1 text-label-sm">
+                      <option selected>Ivory</option><option>Sand</option><option>Terracotta</option><option>Sage</option>
+                    </select>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="text-body-sm text-muted">Qty: 1</span>
+                    <span class="font-title text-title-md text-espresso tabular-nums">₹4,899</span>
+                  </div>
+                </div>
+              </article></section>
+
+      <!-- Right: Order Summary Panel -->
+      <aside class="lg:col-span-5 bg-card border border-sand rounded-lg p-6 space-y-5">
+        <!-- Free Shipping Meter -->
+        <div class="p-4 rounded-md bg-surface-container-low border border-sand">
+          <p id="cart-ship-msg" class="text-body-sm font-medium text-espresso mb-2">Free Express Shipping unlocked!</p>
+          <div class="w-full h-2 bg-sand rounded-full overflow-hidden">
+            <div id="cart-ship-bar" class="h-full bg-sage transition-all duration-surface-enter" style="width: 100%;"></div>
+          </div>
+        </div>
+
+        <!-- Coupons -->
+        <div class="border-t border-sand pt-4">
+          <p class="text-label-md text-espresso mb-2">Coupons &amp; Atelier Offers</p>
+          <div class="flex gap-2 mb-3">
+            <input id="coupon-input" type="text" placeholder="Enter code (e.g. LINEN10)" class="flex-1 rounded-full border border-sand bg-ivory px-4 py-2 text-body-sm focus:border-espresso focus:ring-0">
+            <button id="apply-coupon-btn" type="button" class="px-5 py-2 rounded-full bg-espresso text-on-primary text-label-md">Apply</button>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-code="LINEN10" class="coupon-chip px-3 py-1 rounded-full border border-sand bg-ivory text-label-sm text-espresso hover:border-espresso">LINEN10 (10% Off)</button>
+            <button type="button" data-code="SET10" class="coupon-chip px-3 py-1 rounded-full border border-sand bg-ivory text-label-sm text-espresso hover:border-espresso">SET10 (Studio 10%)</button>
+            <button type="button" data-code="FREESHIP" class="coupon-chip px-3 py-1 rounded-full border border-sand bg-ivory text-label-sm text-espresso hover:border-espresso">FREESHIP</button>
+          </div>
+          <p id="coupon-status" class="text-body-sm text-sage-deep mt-2"></p>
+        </div>
+
+        <!-- Gift & Keepsake Packaging Toggle -->
+        <div class="border-t border-sand pt-4">
+          <input id="gift-toggle" type="checkbox" class="sr-only peer">
+          <label for="gift-toggle" class="flex items-center justify-between gap-3 cursor-pointer">
+            <div>
+              <p class="text-label-md text-espresso">Wrap in Signature Linen Pouch &amp; Wax-Sealed Note</p>
+              <p class="text-body-sm text-muted">Hand-stamped antique gold seal (+₹150)</p>
+            </div>
+            <span class="px-3 py-1 rounded-full border border-sand text-label-sm text-espresso">Toggle Note</span>
+          </label>
+          <div id="gift-box" class="hidden peer-checked:block mt-3 space-y-3">
+            <textarea id="gift-message" maxlength="150" rows="2" placeholder="Write your keepsake note (max 150 chars)..." class="w-full rounded-md border border-sand bg-ivory p-3 text-body-sm focus:border-espresso focus:ring-0"></textarea>
+            <div class="p-4 rounded-md bg-ivory border border-sand text-center">
+              <span class="inline-block w-6 h-6 rounded-full bg-gold text-on-gold text-label-sm leading-6 mb-1">L&amp;L</span>
+              <p id="gift-preview-text" class="font-headline italic text-body-lg text-espresso">Your handwritten note will appear here...</p>
+            </div>
+        </div>
+        </div>
+
+        <!-- Breakdown -->
+        <div class="border-t border-sand pt-4 space-y-2 text-body-md tabular-nums">
+          <div class="flex justify-between"><span class="text-muted">Bag Total</span><span id="sum-subtotal">₹7,798</span></div>
+          <div class="flex justify-between"><span class="text-muted">Coupon Discount</span><span id="sum-discount" class="text-sage-deep">-₹0</span></div>
+          <div class="flex justify-between"><span class="text-muted">Gift Packaging</span><span id="sum-gift">₹0</span></div>
+          <div class="flex justify-between"><span class="text-muted">Shipping</span><span id="sum-shipping">FREE</span></div>
+          <div class="flex justify-between pt-3 border-t border-sand font-title text-title-lg text-espresso">
+            <span>Grand Total</span>
+            <span id="sum-total">₹7,798</span>
+          </div>
+        </div>
+
+        <a href="Checkout.html" class="block w-full py-3.5 rounded-full bg-terracotta-deep text-center text-on-terracotta-deep text-label-lg hover:bg-espresso hover:text-on-primary transition-colors">Proceed to Checkout</a>
+      </aside>
+    </div>
+  </main>
+
+  
+
+
+
+  <!-- Global Footer -->
+  <footer class="bg-espresso text-ivory border-t border-espresso mt-12">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="space-y-3">
+        <a href="Home.html" class="flex items-center gap-2">
+          <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+            <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+        </a>
+        <p class="font-headline italic text-body-lg text-sand">Woven Slow. Worn Always.</p>
+        <p class="text-body-sm text-outline-variant">Crafted in Jaipur &amp; Bengaluru from 100% pure flax linen and hand-embroidered cotton lace.</p>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-3">Boutique</p>
+        <ul class="space-y-2 text-body-md text-sand">
+          <li><a href="Home.html" class="hover:text-terracotta-soft transition-colors">Home</a></li>
+          <li><a href="Shop.html" class="hover:text-terracotta-soft transition-colors">All Collections</a></li>
+          <li><a href="ProductDetail.html" class="hover:text-terracotta-soft transition-colors">Featured Atelier Piece</a></li>
+          <li><a href="StyleStudio.html" class="hover:text-terracotta-soft transition-colors">Style Studio</a></li>
+          <li><a href="Drops.html" class="hover:text-terracotta-soft transition-colors">Monsoon Loom Drops</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-3">Customer Care</p>
+        <ul class="space-y-2 text-body-md text-sand">
+          <li><a href="Wishlist.html" class="hover:text-terracotta-soft transition-colors">Wishlist</a></li>
+          <li><a href="Cart.html" class="hover:text-terracotta-soft transition-colors">Shopping Bag</a></li>
+          <li><a href="Checkout.html" class="hover:text-terracotta-soft transition-colors">Checkout</a></li>
+          <li><a href="Account.html" class="hover:text-terracotta-soft transition-colors">Account &amp; Orders</a></li>
+          <li><a href="AuthAdmin.html" class="hover:text-terracotta-soft transition-colors">Sign In / Seller Admin</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-2">Atelier List</p>
+        <p class="text-body-sm text-outline-variant mb-3">Use code <span class="text-gold font-semibold">LINEN10</span> for 10% off your first edit &amp; complimentary linen pouch packaging.</p>
+        <div class="flex flex-wrap gap-1.5 mt-4">
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">UPI</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">Visa</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">Mastercard</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">RuPay</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">COD</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body></html>

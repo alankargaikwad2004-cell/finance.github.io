@@ -1,0 +1,277 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Detail — Linen &amp; Lace</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-ivory text-espresso font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Announcement Strip -->
+  <div class="bg-espresso text-on-primary py-2 px-4 text-center">
+    <p class="text-body-sm font-body tracking-wide">Complimentary Linen Pouch &amp; Wax-Sealed Note on orders above <span class="tabular-nums">₹2,999</span></p>
+  </div>
+
+  <!-- Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 bg-espresso text-on-primary border-b border-espresso shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-4">
+      <a href="Home.html" class="flex items-center gap-2.5 shrink-0" aria-label="Linen and Lace Home">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+          <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+          <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+        </svg>
+        <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6" aria-label="Primary Navigation">
+        <a href="Shop.html?filter=new" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">New In</a>
+        <a href="Shop.html?category=Linen%20Shirts" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Clothing</a>
+        <a href="Shop.html?category=Woven%20Bags" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Accessories</a>
+        <a href="StyleStudio.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">The Edit</a>
+        <a href="Drops.html" class="text-label-lg text-ivory hover:text-terracotta-soft transition-colors">Drops</a>
+      </nav>
+      <div class="flex items-center gap-2 shrink-0">
+        <a href="StyleStudio.html" aria-label="Style Studio" class="w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors"><span class="material-symbols-outlined text-title-md">auto_awesome</span></a>
+        <a href="Account.html" aria-label="Account" class="w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors"><span class="material-symbols-outlined text-title-md">person</span></a>
+        <a href="Wishlist.html" aria-label="Wishlist" class="relative w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">
+          <span class="material-symbols-outlined text-title-md">favorite</span>
+          <span class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-sm flex items-center justify-center tabular-nums">3</span>
+        </a>
+        <a href="Cart.html" aria-label="Shopping Bag" class="relative w-9 h-9 rounded-full border border-sand/30 bg-ivory/10 flex items-center justify-center text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">
+          <span class="material-symbols-outlined text-title-md">shopping_bag</span>
+          <span class="absolute -top-1 -right-1 min-w-4 h-4 px-1 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-sm flex items-center justify-center tabular-nums">2</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-8 space-y-14">
+    <!-- Breadcrumbs -->
+    <p class="text-body-sm text-muted"><a href="Home.html" class="hover:text-espresso">Home</a> / <a href="Shop.html" class="hover:text-espresso">Shop</a> / <span id="pdp-breadcrumb" class="text-espresso">Ivory Pure Linen Shirt</span></p>
+
+    <!-- Split Layout -->
+    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+      <!-- Left Column: 2-Col Zoomable Gallery -->
+      <div class="lg:col-span-7 grid grid-cols-2 gap-4">
+        <button type="button" data-zoom-img class="gallery-tile col-span-2 sm:col-span-1 rounded-md overflow-hidden border border-sand bg-card h-96 group relative">
+          <img id="pdp-img-1" src="images/image_5.png" alt="Primary studio view" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+          <span class="absolute bottom-3 right-3 px-2.5 py-1 rounded-full bg-card/90 border border-sand text-label-sm text-espresso">Tap to Zoom</span>
+        </button>
+        <button type="button" data-zoom-img class="gallery-tile col-span-2 sm:col-span-1 rounded-md overflow-hidden border border-sand bg-card h-96 group relative">
+          <img id="pdp-img-2" src="images/image_15.png" alt="Editorial model view" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+        </button>
+        <button type="button" data-zoom-img class="gallery-tile col-span-2 rounded-md overflow-hidden border border-sand bg-card h-72 group relative">
+          <img id="pdp-img-3" src="images/image_14.png" alt="Macro weave and lace detail" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-surface-enter">
+          <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-ivory/95 border border-sand text-label-sm text-espresso">Macro Weave &amp; Lace Close-Up</span>
+        </button>
+      </div>
+
+      <!-- Right Column: Sticky Details Panel -->
+      <div class="lg:col-span-5 lg:sticky lg:top-24 bg-card border border-sand rounded-md p-6 space-y-5">
+        <div>
+          <div class="flex items-center justify-between gap-2">
+            <span class="text-label-sm text-sage-deep uppercase tracking-wider">Linen &amp; Lace Atelier</span>
+            <a href="#reviews-section" class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-gold-soft text-on-gold text-label-sm tabular-nums">★ 4.9 (142)</a>
+          </div>
+          <h1 id="pdp-title" class="font-headline text-headline-lg text-espresso mt-1">Ivory Pure Linen Shirt</h1>
+          <div class="flex items-baseline gap-3 mt-2 tabular-nums">
+            <span id="pdp-price" class="font-title text-headline-md text-espresso">₹2,899</span>
+            <span id="pdp-mrp" class="text-body-md text-muted line-through">₹3,499</span>
+            <span id="pdp-discount" class="px-2 py-0.5 rounded-full bg-terracotta-soft text-terracotta-deep text-label-sm">17% OFF</span>
+          </div>
+          <p class="text-body-sm text-muted mt-1">Inclusive of all taxes · <span id="pdp-gsm">160 GSM Pure Flax</span></p>
+        </div>
+
+        <!-- Color Swatches -->
+        <div class="border-t border-sand pt-4">
+          <p class="text-label-md text-espresso mb-2">Finish: <span id="pdp-color-label" class="font-semibold">Ivory</span></p>
+          <div id="pdp-swatches" class="flex items-center gap-2.5">
+            <label class="cursor-pointer"><input type="radio" name="pdp-color" class="sr-only peer" checked><span class="block w-8 h-8 rounded-full bg-ivory border border-outline-variant peer-checked:border-2 peer-checked:border-espresso" aria-label="Ivory"></span></label>
+            <label class="cursor-pointer"><input type="radio" name="pdp-color" class="sr-only peer"><span class="block w-8 h-8 rounded-full bg-terracotta border border-outline-variant peer-checked:border-2 peer-checked:border-espresso" aria-label="Terracotta"></span></label>
+            <label class="cursor-pointer"><input type="radio" name="pdp-color" class="sr-only peer"><span class="block w-8 h-8 rounded-full bg-sage border border-outline-variant peer-checked:border-2 peer-checked:border-espresso" aria-label="Sage"></span></label>
+          </div>
+        </div>
+
+        <!-- Size Chips & Size Guide Trigger -->
+        <div>
+          <div class="flex items-center justify-between mb-2">
+            <p class="text-label-md text-espresso">Select Size</p>
+            <a href="#size-guide-section" class="text-label-md text-terracotta-deep underline">Size &amp; Fit Guide</a>
+          </div>
+          <div id="pdp-sizes" class="flex flex-wrap gap-2">
+            <label class="cursor-pointer"><input type="radio" name="pdp-size" class="sr-only peer"><span class="inline-block px-4 py-2 rounded-full border border-sand text-label-md text-espresso peer-checked:border-2 peer-checked:border-espresso peer-checked:bg-espresso peer-checked:text-on-primary">XS</span></label>
+            <label class="cursor-pointer"><input type="radio" name="pdp-size" class="sr-only peer"><span class="inline-block px-4 py-2 rounded-full border border-sand text-label-md text-espresso peer-checked:border-2 peer-checked:border-espresso peer-checked:bg-espresso peer-checked:text-on-primary">S</span></label>
+            <label class="cursor-pointer"><input type="radio" name="pdp-size" class="sr-only peer" checked><span class="inline-block px-4 py-2 rounded-full border border-sand text-label-md text-espresso peer-checked:border-2 peer-checked:border-espresso peer-checked:bg-espresso peer-checked:text-on-primary">M</span></label>
+            <label class="cursor-pointer"><input type="radio" name="pdp-size" class="sr-only peer"><span class="inline-block px-4 py-2 rounded-full border border-sand text-label-md text-espresso peer-checked:border-2 peer-checked:border-espresso peer-checked:bg-espresso peer-checked:text-on-primary">L</span></label>
+            <span class="px-4 py-2 rounded-full border border-sand text-label-md text-muted line-through opacity-50">XL</span>
+          </div>
+        </div>
+
+        <!-- Primary CTAs -->
+        <div class="flex gap-3">
+          <a href="Cart.html" class="flex-1 py-3.5 rounded-full bg-terracotta-deep text-on-terracotta-deep text-center text-label-lg hover:bg-espresso hover:text-on-primary transition-colors">Add to Bag</a>
+          <a href="Wishlist.html" aria-label="Save to Wishlist" class="w-12 h-12 rounded-full border border-sand bg-card flex items-center justify-center text-espresso hover:border-espresso hover:text-terracotta-deep"><span class="material-symbols-outlined">favorite</span></a>
+        </div>
+        <p id="pdp-added-toast" hidden class="text-body-sm text-sage-deep font-semibold">Added to your bag! <a href="Cart.html" class="underline">View Bag</a></p>
+
+        <!-- Inline Size Guide Details -->
+        <details id="size-guide-section" class="border-t border-sand pt-3">
+          <summary class="cursor-pointer font-title text-title-md text-espresso flex items-center justify-between">Measurement Chart (Inches)</summary>
+          <table class="w-full text-left text-body-sm border-collapse tabular-nums mt-2">
+            <thead><tr class="border-b border-sand text-muted"><th class="py-1.5">Size</th><th>Bust</th><th>Waist</th><th>Length</th></tr></thead>
+            <tbody class="divide-y divide-sand">
+              <tr><td class="py-1.5 font-semibold">XS</td><td>32"</td><td>26"</td><td>25"</td></tr>
+              <tr><td class="py-1.5 font-semibold">S</td><td>34"</td><td>28"</td><td>26"</td></tr>
+              <tr><td class="py-1.5 font-semibold">M</td><td>36"</td><td>30"</td><td>26.5"</td></tr>
+              <tr><td class="py-1.5 font-semibold">L</td><td>38"</td><td>32"</td><td>27"</td></tr>
+            </tbody>
+          </table>
+        </details>
+
+        <!-- Pincode Delivery Checker -->
+        <!-- Expandable Accordions -->
+        <div class="border-t border-sand pt-2 divide-y divide-sand">
+          <details open class="py-3">
+            <summary class="cursor-pointer font-title text-title-md text-espresso flex items-center justify-between">Fabric &amp; Craftsmanship</summary>
+            <p class="text-body-sm text-muted mt-2">Woven from long-staple European flax and finished in our Jaipur atelier with breathable mother-of-pearl buttons.</p>
+          </details>
+          <details class="py-3">
+            <summary class="cursor-pointer font-title text-title-md text-espresso flex items-center justify-between">Garment Care Instructions</summary>
+            <p class="text-body-sm text-muted mt-2">Gentle cold hand wash with mild pH-neutral soap. Line dry in shade; steam while slightly damp for a relaxed drape.</p>
+          </details>
+          <details class="py-3">
+            <summary class="cursor-pointer font-title text-title-md text-espresso flex items-center justify-between">3 Ways to Style This</summary>
+            <div class="grid grid-cols-3 gap-2 mt-3">
+              <a href="StyleStudio.html" class="p-2 rounded border border-sand bg-ivory text-center text-label-sm text-espresso">Tucked + Wide Trousers</a>
+              <a href="StyleStudio.html" class="p-2 rounded border border-sand bg-ivory text-center text-label-sm text-espresso">Open Over Lace Midi</a>
+              <a href="StyleStudio.html" class="p-2 rounded border border-sand bg-ivory text-center text-label-sm text-espresso">Knotted + Rattan Tote</a>
+            </div>
+          </details>
+        </div>
+      </div>
+    </div>
+
+    <!-- Complete the Look Bundle -->
+    <section class="bg-surface-container-low border border-sand rounded-lg p-6 lg:p-8">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <div>
+          <span class="text-label-sm text-terracotta-deep uppercase">Complete the Look · Save 10%</span>
+          <h2 class="font-headline text-headline-md text-espresso mt-0.5">Curated 3-Piece Atelier Pairing</h2>
+        </div>
+        <a href="Cart.html" class="px-6 py-3 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-lg hover:bg-espresso hover:text-on-primary transition-colors tabular-nums">Add All 3 Pieces (₹7,737)</a>
+      </div>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <div class="bg-card border border-sand rounded-md p-3 flex items-center gap-3">
+          <img src="images/image_5.png" alt="Ivory Pure Linen Shirt" class="w-16 h-20 object-cover rounded">
+          <div>
+            <p class="font-title text-title-md text-espresso">Ivory Pure Linen Shirt</p>
+            <p class="text-body-sm text-muted tabular-nums">₹2,899</p>
+          </div>
+        </div>
+        <div class="bg-card border border-sand rounded-md p-3 flex items-center gap-3">
+          <img src="images/image_7.png" alt="Woven Rattan Tote" class="w-16 h-20 object-cover rounded">
+          <div>
+            <p class="font-title text-title-md text-espresso">Woven Rattan Tote</p>
+            <p class="text-body-sm text-muted tabular-nums">₹3,499</p>
+          </div>
+        </div>
+        <div class="bg-card border border-sand rounded-md p-3 flex items-center gap-3">
+          <img src="images/image_12.png" alt="Baroque Pearl Earrings" class="w-16 h-20 object-cover rounded">
+          <div>
+            <p class="font-title text-title-md text-espresso">Baroque Pearl Earrings</p>
+            <p class="text-body-sm text-muted tabular-nums">₹2,199</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Verified Reviews & Fit Feedback -->
+    <section id="reviews-section" class="border-t border-sand pt-10 grid grid-cols-1 lg:grid-cols-12 gap-8">
+      <div class="lg:col-span-4 bg-card border border-sand rounded-md p-6 space-y-4">
+        <h2 class="font-headline text-headline-md text-espresso">Customer Reviews</h2>
+        <div class="flex items-center gap-2 tabular-nums">
+          <span class="font-headline text-display-md text-espresso">4.9</span>
+          <span class="text-body-md text-muted">out of 5 (142 verified buyers)</span>
+        </div>
+        <div class="pt-2 border-t border-sand">
+          <p class="text-label-md text-espresso mb-2">Fit Feedback</p>
+          <div class="flex justify-between text-label-sm text-muted mb-1">
+            <span>Runs Small</span>
+            <span class="font-semibold text-espresso">True to Size</span>
+            <span>Runs Large</span>
+          </div>
+          <div class="w-full h-2 bg-sand rounded-full relative">
+            <div class="w-4 h-4 rounded-full bg-espresso absolute top-1/2 -translate-y-1/2 left-1/2 -translate-x-1/2"></div>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-8 space-y-4">
+        <div class="bg-card border border-sand rounded-md p-5">
+          <div class="flex items-center justify-between mb-2">
+            <p class="font-title text-title-md text-espresso">Meera Kapoor · Mumbai</p>
+            <span class="text-label-sm text-sage-deep">Verified Buyer · Size M</span>
+          </div>
+          <p class="text-body-md text-muted">The 160 GSM linen feels substantial yet breezy even in humid Mumbai weather. The mother-of-pearl buttons and French seams are worth every rupee.</p>
+        </div>
+        <div class="bg-card border border-sand rounded-md p-5">
+          <div class="flex items-center justify-between mb-2">
+            <p class="font-title text-title-md text-espresso">Rhea Deshmukh · Pune</p>
+            <span class="text-label-sm text-sage-deep">Verified Buyer · Size S</span>
+          </div>
+          <p class="text-body-md text-muted">Arrived wrapped in a reusable linen pouch with a wax-sealed card. True to size with a relaxed editorial drape.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  
+  <!-- Global Footer -->
+  <footer class="bg-espresso text-ivory border-t border-espresso mt-12">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="space-y-3">
+        <a href="Home.html" class="flex items-center gap-2">
+          <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+            <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+        </a>
+        <p class="font-headline italic text-body-lg text-sand">Woven Slow. Worn Always.</p>
+        <p class="text-body-sm text-outline-variant">Crafted in Jaipur &amp; Bengaluru from 100% pure flax linen and hand-embroidered cotton lace.</p>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-3">Boutique</p>
+        <ul class="space-y-2 text-body-md text-sand">
+          <li><a href="Home.html" class="hover:text-terracotta-soft transition-colors">Home</a></li>
+          <li><a href="Shop.html" class="hover:text-terracotta-soft transition-colors">All Collections</a></li>
+          <li><a href="ProductDetail.html" class="hover:text-terracotta-soft transition-colors">Featured Atelier Piece</a></li>
+          <li><a href="StyleStudio.html" class="hover:text-terracotta-soft transition-colors">Style Studio</a></li>
+          <li><a href="Drops.html" class="hover:text-terracotta-soft transition-colors">Monsoon Loom Drops</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-3">Customer Care</p>
+        <ul class="space-y-2 text-body-md text-sand">
+          <li><a href="Wishlist.html" class="hover:text-terracotta-soft transition-colors">Wishlist</a></li>
+          <li><a href="Cart.html" class="hover:text-terracotta-soft transition-colors">Shopping Bag</a></li>
+          <li><a href="Checkout.html" class="hover:text-terracotta-soft transition-colors">Checkout</a></li>
+          <li><a href="Account.html" class="hover:text-terracotta-soft transition-colors">Account &amp; Orders</a></li>
+          <li><a href="AuthAdmin.html" class="hover:text-terracotta-soft transition-colors">Sign In / Seller Admin</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-2">Atelier List</p>
+        <p class="text-body-sm text-outline-variant mb-3">Use code <span class="text-gold font-semibold">LINEN10</span> for 10% off your first edit &amp; complimentary linen pouch packaging.</p>
+        <div class="flex flex-wrap gap-1.5 mt-4">
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">UPI</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">Visa</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">Mastercard</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">RuPay</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">COD</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body></html>

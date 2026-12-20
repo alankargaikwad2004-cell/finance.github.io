@@ -1,0 +1,200 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sign In &amp; Seller Atelier Admin — Linen &amp; Lace</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-ivory text-espresso font-body min-h-[1024px] flex flex-col auth-admin-mode" data-stitch-vh="min-h-[1024px]===min-h-screen">
+  <input type="radio" name="auth-mode" id="mode-r-auth" class="sr-only" checked>
+  <input type="radio" name="auth-mode" id="mode-r-admin" class="sr-only">
+
+  <!-- Top Mode Switcher -->
+  <header class="sticky top-0 z-40 bg-espresso text-on-primary border-b border-espresso shadow-sm px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between">
+    <a href="Home.html" class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</a>
+    <div class="flex items-center gap-2">
+      <a href="Shop.html" class="px-4 py-1.5 rounded-full border border-sand/30 bg-ivory/10 text-ivory hover:border-terracotta hover:bg-terracotta-deep/80 text-label-md transition-colors">Shop</a>
+      <label for="mode-r-auth" class="mode-lbl-auth cursor-pointer px-4 py-1.5 rounded-full border border-sand/30 text-label-md transition-colors">Sign In / Sign Up</label>
+      <label for="mode-r-admin" class="mode-lbl-admin cursor-pointer px-4 py-1.5 rounded-full border border-sand/30 text-label-md transition-colors">Seller Atelier Admin</label>
+    </div>
+  </header>
+
+  <!-- 1. Split-Screen Auth View -->
+  <main id="auth-view" class="flex-1 grid grid-cols-1 lg:grid-cols-2">
+    <div class="relative min-h-[380px] lg:min-h-[1024px]" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <img src="images/image_2.png" alt="Linen and Lace editorial campaign" class="w-full h-full object-cover">
+      <div class="absolute inset-0 bg-espresso/45 p-8 lg:p-12 flex flex-col justify-between text-on-primary">
+        <div class="flex items-center gap-2.5">
+          <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+            <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FFFFFF" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#C9A96E" stroke-width="1.4" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-headline-md tracking-widest">Linen &amp; Lace</span>
+        </div>
+        <blockquote class="max-w-md">
+          <p class="font-headline italic text-headline-lg">&#34;Quiet luxury is felt in the weave of the flax and the patience of the stitch.&#34;</p>
+          <footer class="text-body-sm text-ivory mt-2">Woven Slow. Worn Always.</footer>
+        </blockquote>
+      </div>
+    </div>
+
+    <div class="flex items-center justify-center p-8 lg:p-16">
+      <div class="w-full max-w-md bg-card border border-sand rounded-lg p-8 space-y-6">
+        <div>
+          <h1 class="font-headline text-headline-lg text-espresso">Welcome to the Atelier</h1>
+          <p class="text-body-sm text-muted text-pretty mt-1">Sign in with Mobile OTP or Email for orders and Linen Coins.</p>
+        </div>
+        <form action="Account.html" method="get" class="space-y-4">
+          <label class="block"><span class="text-label-md text-espresso">Email or Mobile (+91)</span><input type="text" required placeholder="ananya@atelier.in" class="mt-1 w-full rounded border border-sand bg-ivory px-3.5 py-2.5 text-body-md"></label>
+          <label class="block"><span class="text-label-md text-espresso">Password / OTP</span><input type="password" required placeholder="••••••" class="mt-1 w-full rounded border border-sand bg-ivory px-3.5 py-2.5 text-body-md"></label>
+          <button type="submit" class="w-full py-3 rounded-full bg-terracotta-deep text-on-terracotta-deep text-label-lg hover:bg-espresso hover:text-on-primary transition-colors">Sign In</button>
+        </form>
+        <a href="Account.html" class="block text-center w-full py-2.5 rounded-full border border-sand text-label-md text-espresso hover:border-espresso">Quick Demo Login (Ananya Sharma)</a>
+        <p id="auth-msg" class="text-body-sm text-sage-deep text-center font-semibold">Signed in! <a href="Account.html" class="underline">Go to Account</a></p>
+      </div>
+    </div>
+  </main>
+
+  <!-- 2. Admin / Seller Dashboard View -->
+  <main id="admin-view" class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-8 space-y-8">
+    <div class="flex flex-wrap items-center justify-between gap-4">
+      <div>
+        <span class="text-label-sm text-terracotta-deep uppercase">Atelier Operations</span>
+        <h2 class="font-headline text-display-md text-espresso">Seller &amp; Inventory Dashboard</h2>
+      </div>
+      <a href="Shop.html" class="px-5 py-2.5 rounded-full bg-terracotta-deep text-on-terracotta-deep hover:bg-espresso hover:text-on-primary transition-colors text-label-md">View Live Boutique</a>
+    </div>
+
+    <!-- KPI Cards -->
+    <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 tabular-nums">
+      <div class="bg-card border border-sand rounded-md p-5"><p class="text-label-sm text-muted">7-Day Revenue</p><p class="font-headline text-headline-lg text-espresso mt-1">₹4,82,900</p></div>
+      <div class="bg-card border border-sand rounded-md p-5"><p class="text-label-sm text-muted">Active Orders</p><p class="font-headline text-headline-lg text-espresso mt-1">38</p></div>
+      <div class="bg-card border border-sand rounded-md p-5"><p class="text-label-sm text-muted">Conversion Rate</p><p class="font-headline text-headline-lg text-sage-deep mt-1">4.6%</p></div>
+      <div class="bg-card border border-sand rounded-md p-5"><p class="text-label-sm text-muted">Low Stock Alerts</p><p class="font-headline text-headline-lg text-terracotta-deep mt-1">3 SKUs</p></div>
+    </div>
+
+    <!-- 7-Day Revenue Bar Chart -->
+    <section class="bg-card border border-sand rounded-lg p-6">
+      <h3 class="font-title text-title-md text-espresso mb-4">7-Day Revenue (₹)</h3>
+      <div class="grid grid-cols-7 gap-3 items-end h-44 pt-4">
+        <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-espresso rounded-t" style="height: 55%;"></div><span class="text-label-sm text-muted">Mon</span></div>
+        <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-espresso rounded-t" style="height: 70%;"></div><span class="text-label-sm text-muted">Tue</span></div>
+        <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-sage rounded-t" style="height: 62%;"></div><span class="text-label-sm text-muted">Wed</span></div>
+        <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-espresso rounded-t" style="height: 85%;"></div><span class="text-label-sm text-muted">Thu</span></div>
+        <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-terracotta-deep rounded-t" style="height: 95%;"></div><span class="text-label-sm text-muted">Fri</span></div>
+        <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-terracotta-deep rounded-t" style="height: 100%;"></div><span class="text-label-sm text-muted">Sat</span></div>
+        <div class="flex flex-col items-center gap-1 h-full justify-end"><div class="w-full bg-sage rounded-t" style="height: 78%;"></div><span class="text-label-sm text-muted">Sun</span></div>
+      </div>
+    </section>
+
+    <!-- Inventory Manager Table -->
+    <section class="bg-card border border-sand rounded-lg p-6">
+      <h3 class="font-title text-title-md text-espresso mb-4">Product &amp; Inventory Manager</h3>
+      <div class="overflow-x-auto">
+        <table class="w-full text-left text-body-sm border-collapse tabular-nums">
+          <thead><tr class="border-b border-sand text-muted"><th class="py-2">Product</th><th>Price</th><th>Stock Status</th></tr></thead>
+          <tbody id="admin-inv-rows" class="divide-y divide-sand">
+        <tr>
+          <td class="py-3 font-medium text-espresso">Ivory Pure Linen Shirt</td>
+          <td>₹2,899</td>
+          <td>
+            <select class="rounded-full border border-sand bg-ivory px-3 py-1 text-label-sm">
+              <option selected>In Stock</option>
+              <option >Low Stock</option>
+              <option>Sold Out</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td class="py-3 font-medium text-espresso">Jaipur Lace Midi Dress</td>
+          <td>₹4,899</td>
+          <td>
+            <select class="rounded-full border border-sand bg-ivory px-3 py-1 text-label-sm">
+              <option >In Stock</option>
+              <option selected>Low Stock</option>
+              <option>Sold Out</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td class="py-3 font-medium text-espresso">Woven Rattan & Linen Tote</td>
+          <td>₹3,499</td>
+          <td>
+            <select class="rounded-full border border-sand bg-ivory px-3 py-1 text-label-sm">
+              <option selected>In Stock</option>
+              <option >Low Stock</option>
+              <option>Sold Out</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td class="py-3 font-medium text-espresso">Linen-Dial Atelier Watch</td>
+          <td>₹7,499</td>
+          <td>
+            <select class="rounded-full border border-sand bg-ivory px-3 py-1 text-label-sm">
+              <option >In Stock</option>
+              <option selected>Low Stock</option>
+              <option>Sold Out</option>
+            </select>
+          </td>
+        </tr></tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  
+
+
+
+  <!-- Global Footer -->
+  <footer class="bg-espresso text-ivory border-t border-espresso mt-12">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="space-y-3">
+        <a href="Home.html" class="flex items-center gap-2">
+          <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+            <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+        </a>
+        <p class="font-headline italic text-body-lg text-sand">Woven Slow. Worn Always.</p>
+        <p class="text-body-sm text-outline-variant">Crafted in Jaipur &amp; Bengaluru from 100% pure flax linen and hand-embroidered cotton lace.</p>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-3">Boutique</p>
+        <ul class="space-y-2 text-body-md text-sand">
+          <li><a href="Home.html" class="hover:text-terracotta-soft transition-colors">Home</a></li>
+          <li><a href="Shop.html" class="hover:text-terracotta-soft transition-colors">All Collections</a></li>
+          <li><a href="ProductDetail.html" class="hover:text-terracotta-soft transition-colors">Featured Atelier Piece</a></li>
+          <li><a href="StyleStudio.html" class="hover:text-terracotta-soft transition-colors">Style Studio</a></li>
+          <li><a href="Drops.html" class="hover:text-terracotta-soft transition-colors">Monsoon Loom Drops</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-3">Customer Care</p>
+        <ul class="space-y-2 text-body-md text-sand">
+          <li><a href="Wishlist.html" class="hover:text-terracotta-soft transition-colors">Wishlist</a></li>
+          <li><a href="Cart.html" class="hover:text-terracotta-soft transition-colors">Shopping Bag</a></li>
+          <li><a href="Checkout.html" class="hover:text-terracotta-soft transition-colors">Checkout</a></li>
+          <li><a href="Account.html" class="hover:text-terracotta-soft transition-colors">Account &amp; Orders</a></li>
+          <li><a href="AuthAdmin.html" class="hover:text-terracotta-soft transition-colors">Sign In / Seller Admin</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-2">Atelier List</p>
+        <p class="text-body-sm text-outline-variant mb-3">Use code <span class="text-gold font-semibold">LINEN10</span> for 10% off your first edit &amp; complimentary linen pouch packaging.</p>
+        <div class="flex flex-wrap gap-1.5 mt-4">
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">UPI</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">Visa</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">Mastercard</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">RuPay</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">COD</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body></html>

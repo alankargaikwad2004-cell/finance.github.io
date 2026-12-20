@@ -1,0 +1,183 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Account &amp; Orders — Linen &amp; Lace</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-ivory text-espresso font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Sticky Top Navbar -->
+  <header class="sticky top-0 z-40 bg-espresso text-on-primary border-b border-espresso shadow-sm">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl h-16 flex items-center justify-between gap-4">
+      <a href="Home.html" class="flex items-center gap-2.5 shrink-0">
+        <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+          <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+          <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+        </svg>
+        <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+      </a>
+      <div class="flex items-center gap-3">
+        <a href="Wishlist.html" class="px-4 py-1.5 rounded-full border border-sand/30 bg-ivory/10 text-label-md text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">Wishlist</a>
+        <a href="Cart.html" class="px-4 py-1.5 rounded-full border border-sand/30 bg-ivory/10 text-label-md text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">Bag</a>
+        <a href="AuthAdmin.html" class="px-4 py-1.5 rounded-full border border-sand/30 bg-ivory/10 text-label-md text-ivory hover:border-terracotta hover:bg-terracotta-deep transition-colors">Seller Admin View</a>
+        <a href="Shop.html" class="px-4 py-1.5 rounded-full bg-terracotta-deep text-on-terracotta-deep hover:bg-ivory hover:text-espresso transition-colors text-label-md font-medium">Shop</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1 max-w-7xl w-full mx-auto px-gutter-md lg:px-gutter-xl py-10 grid grid-cols-1 lg:grid-cols-12 gap-8 items-start account-tabs">
+    <input type="radio" name="acc-tab" id="acc-r-orders" class="sr-only" checked>
+    <input type="radio" name="acc-tab" id="acc-r-coins" class="sr-only">
+    <input type="radio" name="acc-tab" id="acc-r-profile" class="sr-only">
+    <input type="radio" name="acc-tab" id="acc-r-addresses" class="sr-only">
+    <input type="radio" name="acc-tab" id="acc-r-returns" class="sr-only">
+    <!-- Sidebar -->
+    <aside class="lg:col-span-3 bg-card border border-sand rounded-lg p-5 space-y-2">
+      <div class="pb-4 mb-2 border-b border-sand">
+        <p class="font-headline text-headline-md text-espresso">Ananya Sharma</p>
+        <p class="text-body-sm text-muted">ananya@atelier.in</p>
+      </div>
+      <label for="acc-r-orders" class="acc-lbl-orders cursor-pointer block w-full text-left px-4 py-2.5 rounded-full text-label-md">Order History</label>
+      <label for="acc-r-coins" class="acc-lbl-coins cursor-pointer block w-full text-left px-4 py-2.5 rounded-full text-label-md">Linen Coins Wallet</label>
+      <label for="acc-r-profile" class="acc-lbl-profile cursor-pointer block w-full text-left px-4 py-2.5 rounded-full text-label-md">Profile &amp; Vibe</label>
+      <label for="acc-r-addresses" class="acc-lbl-addresses cursor-pointer block w-full text-left px-4 py-2.5 rounded-full text-label-md">Saved Addresses</label>
+      <label for="acc-r-returns" class="acc-lbl-returns cursor-pointer block w-full text-left px-4 py-2.5 rounded-full text-label-md">Returns &amp; Exchanges</label>
+    </aside>
+
+    <!-- Content -->
+    <section class="lg:col-span-9 space-y-6">
+      <!-- Order History -->
+      <div id="acc-panel-orders" class="acc-panel-orders space-y-4">
+        <h1 class="font-headline text-headline-lg text-espresso">Order History</h1>
+        <div id="orders-container" class="space-y-4">
+          <article class="bg-card border border-sand rounded-lg p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-sand pb-3">
+              <div>
+                <p class="font-title text-title-md text-espresso tabular-nums">Order LL-2026-4102</p>
+                <p class="text-body-sm text-muted">Dec 12, 2026 · Jaipur Lace Midi Dress (M)</p>
+              </div>
+              <span class="font-title text-title-md text-espresso tabular-nums">₹4,899</span>
+            </div>
+            <div class="grid grid-cols-4 gap-2 text-center">
+              <div class="py-1.5 rounded-full text-label-sm bg-terracotta-soft text-terracotta-deep font-semibold">Packed</div>
+              <div class="py-1.5 rounded-full text-label-sm bg-terracotta-soft text-terracotta-deep font-semibold">Shipped</div>
+              <div class="py-1.5 rounded-full text-label-sm bg-surface-container-low text-muted">Out for Delivery</div>
+              <div class="py-1.5 rounded-full text-label-sm bg-surface-container-low text-muted">Delivered</div>
+            </div>
+          </article>
+          <article class="bg-card border border-sand rounded-lg p-6 space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b border-sand pb-3">
+              <div>
+                <p class="font-title text-title-md text-espresso tabular-nums">Order LL-2026-3910</p>
+                <p class="text-body-sm text-muted">Nov 28, 2026 · Ivory Pure Linen Shirt (M)</p>
+              </div>
+              <span class="font-title text-title-md text-espresso tabular-nums">₹2,899</span>
+            </div>
+            <div class="grid grid-cols-4 gap-2 text-center">
+              <div class="py-1.5 rounded-full text-label-sm bg-terracotta-soft text-terracotta-deep font-semibold">Packed</div>
+              <div class="py-1.5 rounded-full text-label-sm bg-terracotta-soft text-terracotta-deep font-semibold">Shipped</div>
+              <div class="py-1.5 rounded-full text-label-sm bg-terracotta-soft text-terracotta-deep font-semibold">Out for Delivery</div>
+              <div class="py-1.5 rounded-full text-label-sm bg-terracotta-soft text-terracotta-deep font-semibold">Delivered</div>
+            </div>
+          </article></div>
+      </div>
+
+      <!-- Loyalty Coins -->
+      <div id="acc-panel-coins" class="acc-panel-coins bg-card border border-sand rounded-lg p-6 space-y-4">
+        <h2 class="font-headline text-headline-lg text-espresso">Linen Coins Wallet</h2>
+        <div class="p-5 rounded-md bg-gold-soft border border-gold flex items-center justify-between">
+          <div>
+            <p class="text-label-sm text-on-gold uppercase">Available Balance</p>
+            <p class="font-headline text-display-md text-on-gold tabular-nums">480 Coins</p>
+          </div>
+          <span class="text-body-sm text-on-gold">1 Coin = ₹1 at Checkout</span>
+        </div>
+        <div class="divide-y divide-sand text-body-sm">
+          <div class="py-3 flex justify-between"><span>Monsoon Edit Order #LL-2026-4102</span><span class="text-sage-deep tabular-nums">+280 Coins</span></div>
+          <div class="py-3 flex justify-between"><span>Atelier Welcome Bonus</span><span class="text-sage-deep tabular-nums">+200 Coins</span></div>
+        </div>
+      </div>
+
+      <!-- Profile -->
+      <div id="acc-panel-profile" class="acc-panel-profile bg-card border border-sand rounded-lg p-6 space-y-4">
+        <h2 class="font-headline text-headline-lg text-espresso">Profile &amp; Preferences</h2>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <label class="block"><span class="text-label-sm text-muted">Full Name</span><input type="text" value="Ananya Sharma" class="mt-1 w-full rounded border border-sand bg-ivory px-3 py-2 text-body-md"></label>
+          <label class="block"><span class="text-label-sm text-muted">Email</span><input type="email" value="ananya@atelier.in" class="mt-1 w-full rounded border border-sand bg-ivory px-3 py-2 text-body-md"></label>
+        </div>
+        <p class="text-body-sm text-muted">Saved Style Vibe: <span id="saved-vibe-text" class="px-2.5 py-0.5 rounded-full bg-terracotta-soft text-terracotta-deep text-label-sm font-semibold">Artisanal</span></p>
+      </div>
+
+      <!-- Addresses -->
+      <div id="acc-panel-addresses" class="acc-panel-addresses bg-card border border-sand rounded-lg p-6 space-y-4">
+        <h2 class="font-headline text-headline-lg text-espresso">Saved Addresses</h2>
+        <div class="p-4 rounded-md border border-sand bg-ivory">
+          <p class="font-title text-title-md text-espresso">Home (Default)</p>
+          <p class="text-body-sm text-muted mt-1">14 Koregaon Park Lane 5, Pune, Maharashtra 411001</p>
+        </div>
+      </div>
+
+      <!-- Returns -->
+      <div id="acc-panel-returns" class="acc-panel-returns bg-card border border-sand rounded-lg p-6 space-y-3">
+        <h2 class="font-headline text-headline-lg text-espresso">Returns &amp; Exchanges</h2>
+        <p id="returns-status-text" class="text-body-md text-muted">No active return or exchange requests.</p>
+      </div>
+    </section>
+  </main>
+
+  
+
+
+
+  <!-- Global Footer -->
+  <footer class="bg-espresso text-ivory border-t border-espresso mt-12">
+    <div class="max-w-7xl mx-auto px-gutter-md lg:px-gutter-xl py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+      <div class="space-y-3">
+        <a href="Home.html" class="flex items-center gap-2">
+          <svg width="32" height="32" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="20" cy="20" r="18.5" stroke="#C9A96E" stroke-width="1" stroke-dasharray="2 2"></circle>
+            <path d="M12 11C12 11 10 20 12 27C14 27 18 26 19 24" stroke="#FAF7F2" stroke-width="1.4" stroke-linecap="round"></path>
+            <path d="M21 13C24 13 28 16 24 21C20 26 27 28 29 25" stroke="#B86B5A" stroke-width="1.4" stroke-linecap="round"></path>
+          </svg>
+          <span class="font-headline text-headline-md text-ivory tracking-widest">Linen &amp; Lace</span>
+        </a>
+        <p class="font-headline italic text-body-lg text-sand">Woven Slow. Worn Always.</p>
+        <p class="text-body-sm text-outline-variant">Crafted in Jaipur &amp; Bengaluru from 100% pure flax linen and hand-embroidered cotton lace.</p>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-3">Boutique</p>
+        <ul class="space-y-2 text-body-md text-sand">
+          <li><a href="Home.html" class="hover:text-terracotta-soft transition-colors">Home</a></li>
+          <li><a href="Shop.html" class="hover:text-terracotta-soft transition-colors">All Collections</a></li>
+          <li><a href="ProductDetail.html" class="hover:text-terracotta-soft transition-colors">Featured Atelier Piece</a></li>
+          <li><a href="StyleStudio.html" class="hover:text-terracotta-soft transition-colors">Style Studio</a></li>
+          <li><a href="Drops.html" class="hover:text-terracotta-soft transition-colors">Monsoon Loom Drops</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-3">Customer Care</p>
+        <ul class="space-y-2 text-body-md text-sand">
+          <li><a href="Wishlist.html" class="hover:text-terracotta-soft transition-colors">Wishlist</a></li>
+          <li><a href="Cart.html" class="hover:text-terracotta-soft transition-colors">Shopping Bag</a></li>
+          <li><a href="Checkout.html" class="hover:text-terracotta-soft transition-colors">Checkout</a></li>
+          <li><a href="Account.html" class="hover:text-terracotta-soft transition-colors">Account &amp; Orders</a></li>
+          <li><a href="AuthAdmin.html" class="hover:text-terracotta-soft transition-colors">Sign In / Seller Admin</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-label-lg text-ivory mb-2">Atelier List</p>
+        <p class="text-body-sm text-outline-variant mb-3">Use code <span class="text-gold font-semibold">LINEN10</span> for 10% off your first edit &amp; complimentary linen pouch packaging.</p>
+        <div class="flex flex-wrap gap-1.5 mt-4">
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">UPI</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">Visa</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">Mastercard</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">RuPay</span>
+          <span class="px-2 py-0.5 rounded bg-ivory/10 border border-ivory/20 text-label-sm text-sand">COD</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+</body></html>
